@@ -5,7 +5,7 @@ CONFIG -= qml_debug
 #CONFIG -= qtquickcompiler
 #CONFIG += -static-libgcc -static-libstdc++
 
-
+#asdfasdfasdf
 QT -= gui
 
 CONFIG += warn_off
