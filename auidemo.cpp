@@ -17,7 +17,7 @@
 #include "wx/treectrl.h"
 #include "wx/spinctrl.h"
 #include "wx/artprov.h"
-#include "wx/clipbrd.h"
+#include "wx/clipbrd.h"asdfasdfasdf
 #include "wx/image.h"xzcvzxcvzxcv
 asdasd
 asd
