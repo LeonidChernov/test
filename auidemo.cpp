@@ -13,12 +13,16 @@
 
 
 #include "wx/app.h"
-#include "wx/grid.h"
+#include "wx/grid.h   "
 #include "wx/treectrl.h"
 #include "wx/spinctrl.h"
 #include "wx/artprov.h"
 #include "wx/clipbrd.h"
-#include "wx/image.h"
+#include "wx/image.h"xzcvzxcvzxcv
+asdasd
+asd
+__OPENCL_MEMORY_SCOPE_ALL_SVM_DEVICESasd
+
 #include "wx/colordlg.h"
 1111#include "wx/wxhtml.h"
 #include "wx/imaglist.h111"
